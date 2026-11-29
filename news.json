@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "2026-11-30-test-monitor",
+      "kind": "info",
+      "title": "Snow Trick からのお知らせ",
+      "body": "1年間、無料で使ってくれる人を募集しています。\n気になる方は、Instagram の DM でご連絡ください。",
+      "image": "news/2026-11-monitor.jpg",
+      "url": "https://www.instagram.com/epiphanycreate/",
+      "linkLabel": "Instagram を見る",
+      "pr": true,
+      "publishedAt": "2026-11-30",
+      "expiresAt": "2026-12-07"
+    }
+  ]
+}
